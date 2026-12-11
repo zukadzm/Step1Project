@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Request a reservation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Forum&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="reservation.css">
+</head>
+
+<body>
+    <header>
+        <h2>LA TAVOLA</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="onlineordering.html">Online Ordering</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reservations.html">Reservations</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="user-actions">
+            <a href="registration.html" class="login">
+                <div class="user-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <span class="loginisSpan">Log in</span>
+            </a>
+
+            <a href="#" class="cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+
+        <ul class="burger-menu">
+            <i class="fa-solid fa-bars"></i>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="onlineordering.html">Online Ordering</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </header>
+    <hr>
+
+    <div class="container">
+        <p class="breadcrumb">Home &gt; Reservations</p>
+        <h1>Request a reservation</h1>
+        <p class="subtitle">Select your details and we'll try to get the best seats for you.</p>
+
+        <div class="filters">
+
+            <!-- 1. სტუმრები -->
+            <details class="dropdown">
+                <summary class="select-box">
+                    <span>2 guests</span>
+                    <span>▾</span>
+                </summary>
+                <div class="menu">
+                    <div class="item">1 guest</div>
+                    <div class="item active">2 guests</div>
+                    <div class="item">3 guests</div>
+                    <div class="item">4 guests</div>
+                    <div class="item">5 guests</div>
+                    <div class="item">6 guests</div>
+                </div>
+            </details>
+
+            <!-- 2. კალენდარი -->
+            <details class="dropdown">
+                <summary class="select-box">
+                    <span>09/12/2026</span>
+                    <span>📅</span>
+                </summary>
+                <div class="menu calendar">
+                    <div class="cal-head">
+                        <span>&lt;</span>
+                        <span>December 2026</span>
+                        <span>&gt;</span>
+                    </div>
+                    <div class="cal-grid">
+                        <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+                        <span class="muted">30</span><span class="muted">1</span><span class="muted">2</span><span
+                            class="muted">3</span><span class="muted">4</span><span class="muted">5</span><span
+                            class="muted">6</span>
+                        <span class="muted">7</span><span class="muted">8</span><span
+                            class="active-day">9</span><span>10</span><span>11</span><span>12</span><span>13</span>
+                        <span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span>
+                        <span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span>
+                        <span>28</span><span>29</span><span>30</span><span>31</span><span class="muted">1</span><span
+                            class="muted">2</span><span class="muted">3</span>
+                    </div>
+                </div>
+            </details>
+
+            <!-- 3. დრო -->
+            <details class="dropdown">
+                <summary class="select-box">
+                    <span>08:00</span>
+                    <span>▾</span>
+                </summary>
+                <div class="menu time-list">
+                    <div class="item active">08:00</div>
+                    <div class="item">08:15</div>
+                    <div class="item">08:30</div>
+                    <div class="item">08:45</div>
+                    <div class="item">09:00</div>
+                    <div class="item">09:15</div>
+                    <div class="item">09:30</div>
+                </div>
+            </details>
+
+        </div>
+
+        <hr class="line">
+
+        <!-- დროის სლოტები -->
+        <div class="slots">
+            <div class="slot disabled"></div>
+            <div class="slot disabled"></div>
+            <div class="slot disabled"></div>
+            <div class="slot disabled"></div>
+            <div class="slot disabled"></div>
+
+            <div class="slot disabled"></div>
+            <div class="slot disabled"></div>
+            <div class="slot selected">08:00</div>
+            <div class="slot">08:15</div>
+            <div class="slot">08:30</div>
+
+            <div class="slot">08:45</div>
+            <div class="slot">09:00</div>
+            <div class="slot">09:15</div>
+            <div class="slot">09:30</div>
+            <div class="slot">09:45</div>
+        </div>
+
+        <button class="submit-btn">Request Now</button>
+    </div>
+
+    <footer>
+        <div class="MainOfFooter">
+            <div class="FirstOfFooter">
+                <h3>LA TAVOLA</h3>
+                <p><b>La Tavola – Authentic Italian Dining</b><br>
+                    Bringing the flavors of Italy to your table since 1998.</p>
+            </div>
+
+            <div class="SecondOfFooter">
+                <h4>CONTACT US</h4>
+                <a href="mailto:hello@latavola-italian.com">hello@latavola-italian.com</a>
+                <p>123 Via Roma Street, New York, NY 10012</p>
+                <a href="tel:+12125550198">+1 (212) 555-0198</a>
+            </div>
+
+            <div class="ThirdOfFooter">
+                <h4>FOLLOW US</h4>
+                <p>See our latest dishes, events, and behind-the-scenes moments.</p>
+                <div class="icons">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-tiktok"></i>
+                    <i class="fa-brands fa-facebook-f"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

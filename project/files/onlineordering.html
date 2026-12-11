@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Forum&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="onlineordering.css">
+    <title>Online Ordering</title>
+</head>
+
+<body>
+
+    <header>
+        <h2>LA TAVOLA</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="onlineordering.html">Online Ordering</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reservations.html">Reservations</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="user-actions">
+            <a href="registration.html" class="login">
+                <div class="user-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <span class="loginisSpan">Log in</span>
+            </a>
+
+            <a href="#" class="cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+
+        <ul class="burger-menu">
+            <i class="fa-solid fa-bars"></i>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="onlineordering.html">Online Ordering</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </header>
+    <hr>
+    <div class="order-page">
+
+        <div class="top-banner">
+            <img src="/assets/banner.jpg" alt="Italian Food">
+        </div>
+
+        <div class="order-info">
+            <h1>Online Ordering</h1>
+            <p class="sub-text">You can order online! Browse our menu items and choose what you’d like to order from us.
+            </p>
+
+            <div class="status-badge">
+                <span class="green-dot"></span> Accepting Orders
+            </div>
+
+            <div>
+                <button class="pickup-btn">Pickup</button>
+            </div>
+
+            <div class="pickup-details">
+                <span>🕒 Pickup time: Up to 30 minutes <a href="#">Change</a></span>
+                <span>📍 Pickup Address: 500 Terry Francine Street, San Francisco, CA 94158</span>
+            </div>
+
+            <div class="cat-nav">
+                <a href="#antipasti" class="active-cat">Antipasti</a>
+                <a href="#pasta">Pasta</a>
+                <a href="#pizza">Pizza</a>
+                <a href="#secondi">Secondi</a>
+                <a href="#dolce">Dolce</a>
+                <a href="#wines">Wines & Beverages</a>
+            </div>
+        </div>
+
+        <h2 class="menu-heading">Menu</h2>
+
+        <div class="food-group" id="antipasti">
+            <div class="group-head">
+                <h3>Antipasti</h3>
+                <p>Small plates to start your meal, featuring fresh ingredients and traditional Italian flavors —
+                    perfect for sharing.</p>
+            </div>
+
+            <div class="boxes">
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Bruschetta al Pomodoro</h4>
+                            <p class="box-desc">Toasted rustic bread topped with ripe tomatoes, fresh basil, and
+                                extra...</p>
+                            <p class="small-icons">🌿 🥛</p>
+                        </div>
+                        <p class="box-price">£8.00</p>
+                    </div>
+                    <div class="box-right">
+                        <img src="/assets/bruschetta.avif" alt="Bruschetta">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Calamari Fritti</h4>
+                            <p class="box-desc">Golden-fried squid rings served with lemon and spicy marinara.</p>
+                            <p class="small-icons">🌶️</p>
+                        </div>
+                        <p class="box-price">£12.00</p>
+                    </div>
+                    <div class="box-right">
+                        <img src="/assets/calamari.avif" alt="Calamari">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Caprese Salad</h4>
+                            <p class="box-desc">Fresh mozzarella, vine-ripened tomatoes, and basil drizzled with...</p>
+                            <p class="small-icons">🌿 🌾</p>
+                        </div>
+                        <p class="box-price">£10.00</p>
+                    </div>
+                    <div class="box-right">
+                        <img src="/assets/caprese.avif" alt="Caprese">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="food-group" id="pasta">
+            <div class="group-head">
+                <h3>Pasta</h3>
+                <p>Classic and contemporary pasta dishes made with fresh, high-quality ingredients and time-honored
+                    recipes.</p>
+            </div>
+
+            <div class="boxes">
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Fettuccine Alfredo</h4>
+                            <p class="box-desc">Creamy Parmesan sauce over fresh fettuccine, finished with cracked...
+                            </p>
+                            <p class="small-icons">🌿</p>
+                        </div>
+                        <p class="box-price">£16.00</p>
+                    </div>
+                    <div class="box-right">
+                        <img src="/assets/alfredo.avif" alt="Alfredo">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Penne Arrabbiata</h4>
+                            <p class="box-desc">Short pasta in a spicy garlic-tomato sauce with chili flakes.</p>
+                            <p class="small-icons">🌱 🌶️ 🥛</p>
+                        </div>
+                        <p class="box-price">£15.00</p>
+                    </div>
+                    <div class="box-right">
+                        <img src="/assets/arrabbiata.avif" alt="Arrabbiata">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Gnocchi al Tartufo</h4>
+                            <p class="box-desc">Handmade potato gnocchi in fragrant truffle cream sauce.</p>
+                            <p class="small-icons">🌿</p>
+                        </div>
+                        <p class="box-price">£18.00</p>
+                    </div>
+                    <div class="box-right">
+                        <img src="/assets/gnocchi.avif" alt="Gnocchi">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="food-group" id="pizza">
+            <div class="group-head">
+                <h3>Pizza</h3>
+                <p>Wood-fired, thin-crust pizzas topped with authentic Italian ingredients and baked to golden
+                    perfection.</p>
+            </div>
+
+            <div class="boxes">
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Margherita</h4>
+                            <p class="box-desc">San Marzano tomatoes, fresh mozzarella, basil, and olive oil.</p>
+                            <p class="small-icons">🌿</p>
+                        </div>
+                        <p class="box-price">£14.00</p>
+                    </div>
+                    <div class="box-right">
+                        <img src="/assets/margherita.avif" alt="Margherita">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Diavola</h4>
+                            <p class="box-desc">Spicy salami, mozzarella, tomato sauce, and chili oil.</p>
+                            <p class="small-icons">🌶️</p>
+                        </div>
+                        <p class="box-price">£17.00</p>
+                    </div>
+                    <div class="box-right">
+                        <img src="/assets/pepperoni.avif" alt="Diavola">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Funghi e Tartufo</h4>
+                            <p class="box-desc">Wild mushrooms, mozzarella, truffle oil, and fresh thyme.</p>
+                            <p class="small-icons">🌿</p>
+                        </div>
+                        <p class="box-price">£18.00</p>
+                    </div>
+                    <div class="box-right">
+                        <img src="/assets/funghi.avif" alt="Funghi">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="food-group" id="secondi">
+            <div class="group-head">
+                <h3>Secondi</h3>
+                <p>Hearty meat and fish dishes inspired by the diverse regions of Italy, served with seasonal sides.</p>
+            </div>
+
+            <div class="boxes">
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Pollo alla Parmigiana</h4>
+                            <p class="box-desc">Crispy breaded chicken breast with marinara and melted mozzarella.</p>
+                        </div>
+                        <p class="box-price">£20.00</p>
+                    </div>
+                    <div class="box-right">
+                        <img src="/assets/pollo.avif" alt="Pollo">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Branzino al Limone</h4>
+                            <p class="box-desc">Grilled sea bass with lemon, herbs, and seasonal vegetables.</p>
+                            <p class="small-icons">🥛 🌾</p>
+                        </div>
+                        <p class="box-price">£24.00</p>
+                    </div>
+                    <div class="box-right">
+                        <img src="/assets/branzino.avif" alt="Branzino">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Bistecca Fiorentina</h4>
+                            <p class="box-desc">Tuscan-style T-bone steak grilled to perfection.</p>
+                            <p class="small-icons">🥛 🌾</p>
+                        </div>
+                        <p class="box-price">£32.00</p>
+                    </div>
+                    <div class="box-right">
+                        <img src="/assets/bistecca.avif" alt="Bistecca">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="food-group" id="dolce">
+            <div class="group-head">
+                <h3>Dolce</h3>
+                <p>Sweet endings to your meal — from creamy classics to light, refreshing treats.</p>
+            </div>
+
+            <div class="boxes">
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Tiramisu</h4>
+                            <p class="box-desc">Espresso-soaked ladyfingers layered with mascarpone cream and cocoa.</p>
+                            <p class="small-icons">🌿</p>
+                        </div>
+                        <p class="box-price">£9.00</p>
+                    </div>
+                    <div class="box-right">
+                        <img src="/assets/tiramisu.avif" alt="Tiramisu">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Panna Cotta</h4>
+                            <p class="box-desc">Silky vanilla cream topped with fresh berries.</p>
+                            <p class="small-icons">🌿 🌾</p>
+                        </div>
+                        <p class="box-price">£8.00</p>
+                    </div>
+                    <div class="box-right">
+                        <img src="/assets/pannacotta.avif" alt="Panna Cotta">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Gelato Trio</h4>
+                            <p class="box-desc">Three scoops of seasonal Italian gelato flavors.</p>
+                            <p class="small-icons">🌿</p>
+                        </div>
+                        <p class="box-price">£7.00</p>
+                    </div>
+                    <div class="box-right">
+                        <img src="/assets/gelato.avif" alt="Gelato Trio">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="food-group" id="wines">
+            <div class="group-head">
+                <h3>Wines & Beverages</h3>
+                <p>A curated selection of Italian wines, sparkling drinks, and refreshing non-alcoholic beverages.</p>
+            </div>
+
+            <div class="boxes">
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Chianti Classico DOCG</h4>
+                            <p class="box-desc">Classic Tuscan red wine with notes of cherry and spice.</p>
+                        </div>
+                        <p class="box-price">£9.00</p>
+                    </div>
+                    <div class="box-right">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>Prosecco Brut</h4>
+                            <p class="box-desc">Crisp sparkling wine from Veneto.</p>
+                        </div>
+                        <p class="box-price">£8.00</p>
+                    </div>
+                    <div class="box-right">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="box-left">
+                        <div>
+                            <h4>San Pellegrino Sparkling Water</h4>
+                            <p class="box-desc">Refreshing Italian mineral water.</p>
+                            <p class="small-icons">🍷</p>
+                        </div>
+                        <p class="box-price">£4.00</p>
+                    </div>
+                    <div class="box-right">
+                        <button class="plus-btn">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="MainOfFooter">
+            <div class="FirstOfFooter">
+                <h3>LA TAVOLA</h3>
+                <p><b>La Tavola – Authentic Italian Dining</b><br>
+                    Bringing the flavors of Italy to your table since 1998.</p>
+            </div>
+
+            <div class="SecondOfFooter">
+                <h4>CONTACT US</h4>
+                <a href="mailto:hello@latavola-italian.com">hello@latavola-italian.com</a>
+                <p>123 Via Roma Street, New York, NY 10012</p>
+                <a href="tel:+12125550198">+1 (212) 555-0198</a>
+            </div>
+
+            <div class="ThirdOfFooter">
+                <h4>FOLLOW US</h4>
+                <p>See our latest dishes, events, and behind-the-scenes moments.</p>
+                <div class="icons">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-tiktok"></i>
+                    <i class="fa-brands fa-facebook-f"></i>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="BottomOfFooter">
+            <div class="links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+            <p>© 2035 by La Tavola.</p>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FAF4E6;
+    font-family: "Forum", serif;
+}
+
+.container {
+  width: 900px;
+  margin: 50px auto;
+  text-align: center;
+  color: #5a463c;
+}
+
+.breadcrumb {
+  text-align: left;
+  font-size: 13px;
+  margin-bottom: 30px;
+}
+
+.container h1 {
+  font-weight: normal;
+  font-size: 32px;
+  color: #6b241c;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 14px;
+  margin-bottom: 35px;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.select-box {
+  list-style: none;
+  background-color: #6b241c;
+  color: #ffffff;
+  padding: 12px 20px;
+  border-radius: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.select-box::-webkit-details-marker {
+  display: none;
+}
+
+.menu {
+  position: absolute;
+  top: 48px;
+  left: 0;
+  width: 100%;
+  background-color: #6b241c;
+  color: #ffffff;
+  border-radius: 15px;
+  padding: 10px 0;
+  z-index: 10;
+  text-align: left;
+  animation: fadeIn 1s ease;
+}
+
+.item {
+  padding: 10px 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.item:hover, .item.active {
+  background-color: #85382f;
+}
+
+.time-list {
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.calendar {
+  width: 280px;
+  padding: 15px;
+  text-align: center;
+}
+
+.cal-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  font-size: 12px;
+}
+
+.cal-grid span {
+  padding: 5px;
+  border-radius: 50%;
+}
+
+.muted {
+  opacity: 0.4;
+}
+
+.active-day {
+  background-color: #9e5a52;
+}
+
+.line {
+  border: none;
+  border-top: 1px solid #dfd7c8;
+  margin: 30px 0;
+}
+
+.slots {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+.slot {
+  height: 36px;
+  border-radius: 20px;
+  border: 1px solid #8c7b70;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.slot:hover {
+  background-color: #e6dfd3;
+}
+
+.slot.disabled {
+  background-color: #e5dfd5;
+  border: none;
+  cursor: default;
+}
+
+.slot.selected {
+  background-color: #b07d76;
+  color: #ffffff;
+  border: none;
+}
+
+.submit-btn {
+  background-color: #6b241c;
+  color: #ffffff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #85382f;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 100%; /*  900px აღარ  და 100% გახდა*/
+        padding: 0 15px;
+        margin: 30px auto;
+    }
+
+    .container h1 {
+        font-size: 26px;
+    }
+
+    .filters {
+        grid-template-columns: 1fr; 
+    }
+
+    .calendar {
+        width: 100%;
+    }
+
+    .slots {
+        grid-template-columns: repeat(3, 1fr); /* 5 სვეტიდან 3 */
+    }
+}

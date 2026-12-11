@@ -1,0 +1,836 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FAF4E6;
+    font-family: "Forum", serif;
+}
+
+header {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 38px;
+
+    h2 {
+        color: #4E3629;
+        font-weight: 400;
+    }
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #594137;
+}
+
+nav {
+    margin-left: auto;
+    margin-right: 40px;
+
+    ul {
+        display: flex;
+        gap: 28px;
+    }
+
+    li {
+        list-style: none;
+        font-size: 16px;
+    }
+
+    a {
+        text-decoration: none;
+        color: #5C3D2E;
+    }
+
+    a:hover {
+        color: #7B2D26;
+    }
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.login {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #5C3D2E;
+    font-size: 16px;
+}
+
+.user-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: #7B2D26;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.user-icon i {
+    color: #FAF3E8;
+    font-size: 14px;
+}
+
+.cart {
+    position: relative;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.cart-count {
+    position: absolute;
+    color: #FAF3E8;
+    font-size: 12px;
+    font-weight: bold;
+    top: 56%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.burger-menu {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 0 15px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .user-actions {
+        margin-left: auto;
+        margin-right: 20px;
+        gap: 20px;
+    }
+
+    .loginisSpan {
+        display: none;
+    }
+
+    .burger-menu {
+        display: block;
+        cursor: pointer;
+    }
+
+    .burger-menu i {
+        font-size: 24px;
+        color: #7B2D26;
+    }
+
+    .burger-menu li {
+        display: none;
+        list-style: none;
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 18px;
+    }
+
+    .burger-menu a {
+        text-decoration: none;
+        color: #4E3629;
+    }
+
+    .burger-menu:hover {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 62%;
+        height: 100%;
+        background-color: #FAF4E6;
+        z-index: 20;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 28px;
+        padding-top: 30px;
+        box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0.5);
+    }
+
+    .burger-menu:hover li {
+        display: block;
+    }
+}
+
+
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    h1 {
+        text-align: center;
+        padding-top: 75px;
+        font-size: 120px;
+        font-weight: 100;
+        color: #7B2D26;
+    }
+
+    .firstSection {
+        display: flex;
+        flex-direction: column;
+        gap: 100px;
+    }
+}
+
+.second-section {
+    margin-top: 250px;
+    display: flex;
+    gap: 120px;
+
+    img {
+        width: 790px;
+        height: 550px;
+    }
+
+    button {
+        width: 230px;
+        height: 50px;
+        border-radius: 25px;
+        border: 1px solid #4E3629;
+        color: #563F31;
+        font-size: 20px;
+        margin-top: 20px;
+        background-color: transparent;
+    }
+
+    button:hover {
+        background-color: #7B2D26;
+        transition: 0.3s;
+        color: white;
+
+    }
+
+    p {
+        max-width: 690px;
+        color: #4E3629;
+        font-size: 19px;
+        font-weight: 400;
+    }
+}
+
+.image-container {
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-container img {
+    width: 70%;
+    height: 400px;
+    object-fit: cover;
+    margin-inline: auto;
+
+    animation: grow linear both;
+    /* linear ანიმაციის სიჩქარე თანაბარი იქნება, both - ანიმაციის საწყის და ბოლო მდგომარეობებს ინარჩუნებს შესაბამისად */
+    animation-timeline: view();
+    /* animation-timelineნიშნავს თუ რის მიხედვით უნდა მიმდინარეობდეს ანიმაცია ხოლო view არის ფუნქცია რომელიც ანიმაციას ელემენტის ეკრანზე გამოჩენასა და მის გადაადგილებას უკავშირებს. ანუ მოკლედ ანიმაცია მიჰყვება იმას თუ სად იმყოფება ფოტო ეკრანთან მიმართებით*/
+    animation-range: contain 0% contain 100%;
+}
+
+/* range არის დიაპაზონი, სქროლვის რომელ მონაკვეთში შესრულდეს ანიმაცია ხოლო contain 0 ამ მონაკვეთის დასაწყისი container 100 ამ მონაკვეთის დასასრული და contain არის  */
+@keyframes grow {
+    from {
+        width: 70%;
+        height: 400px;
+    }
+
+    to {
+        width: 100%;
+        height: 700px;
+    }
+}
+
+.show-text {
+    opacity: 0;
+    animation: appear 1s ease forwards;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0.2;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.text-container {
+    transform: scaleY(0);
+    /* აქ 0 იმიტო წერია რო ტექსტი არი შუაში შეკუმშული*/
+    animation: open 1.5s ease forwards;
+}
+
+@keyframes open {
+    to {
+        transform: scaleY(1);
+    }
+}
+
+/* ერთი fr პირვედარჩენილი სივრცის ერთი თანაბარი ნაწილია დაა მეორე fr იგივე ზომა იქნება სვეტი*/
+.food {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 180px 1fr;
+    gap: 18px;
+    height: 750px;
+    padding: 40px;
+
+    h2 {
+        grid-column: 1 / 3;
+        font-size: 65px;
+        color: #7B2D26;
+    }
+
+    .text {
+        p {
+            color: #4E3629;
+            font-size: 30px;
+        }
+    }
+}
+
+
+
+.big-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    grid-row: 2 / 4;
+}
+
+
+.text button {
+    padding: 12px 22px;
+    border-radius: 30px;
+    border: 1px solid;
+    background: transparent;
+    margin-top: 20px;
+}
+
+.small-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.small-images img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.MainOfThird {
+    margin-top: 200px;
+    display: flex;
+    flex-direction: space-between;
+    align-items: center;
+    gap: 50px;
+    align-items: stretch;
+    /* ყველა ბლოკი სურათის სიმაღლეზე იჭიმება */
+}
+
+.SecondOfThird {
+    padding: 0 18px;
+    border-left: 1px solid #3a2e25;
+    border-right: 1px solid #3a2e25;
+    background-size: cover;
+    background-position: center;
+}
+
+/* flex 1 აძლევს ერთნაირ სიგანეს */
+
+
+.FirstOfThird {
+    flex: 1;
+    align-self: flex-start;
+    max-width: 650px;
+    color: #655043;
+
+    p {
+        max-width: 650px;
+        font-size: 19px;
+        line-height: 1.5;
+        color: #4E3629;
+    }
+
+    button {
+        width: 205px;
+        height: 40px;
+        border-radius: 20px;
+        border: 1px solid #4E3629;
+        background-color: transparent;
+        margin-top: 20px;
+    }
+}
+
+.FirstOfThird h2 {
+    font-size: 56px;
+    font-weight: 400;
+    color: #7a2a22;
+}
+
+.ThirdOfThird {
+    flex: 1;
+    align-self: flex-end;
+    max-width: 470px;
+    font-size: 19px;
+
+    p {
+        color: #5D4639;
+    }
+}
+
+.FourthOfThird {
+    width: 100%;
+    margin-top: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.fourth-section {
+    width: 100%;
+    padding: 0 38px;
+    margin-top: 200px;
+}
+
+.MainOfFourth {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.FirstOfFourth {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 18px;
+
+    img {
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    span {
+        font-size: 14px;
+        font-weight: 600;
+        color: #4E3629;
+    }
+}
+
+.SecondOfFourth {
+    p {
+        font-size: 28px;
+        line-height: 1.7;
+        color: #4E3629;
+    }
+}
+
+.ThirdOfFourth {
+    img {
+        width: 100%;
+        height: 700px;
+        object-fit: cover;
+    }
+}
+
+.fifth-section {
+    width: 100%;
+    padding: 0 27px;
+    margin-top: 200px;
+}
+
+.MainOfFifth {
+    display: flex;
+    height: 690px;
+}
+
+.FirstOfFifth {
+    flex: 1;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+}
+
+.SecondOfFifth {
+    flex: 1;
+    background-color: #7B2D26;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+    h2 {
+        font-size: 56px;
+        font-weight: 400;
+        text-align: center;
+        line-height: 1.2;
+        color: #FAF4E6;
+    }
+
+    button {
+        width: 205px;
+        height: 44px;
+        border-radius: 22px;
+        border: 1px solid #FAF4E6;
+        background-color: transparent;
+        color: #FAF4E6;
+        font-size: 16px;
+    }
+
+    button:hover {
+        background-color: #FAF4E6;
+        color: #7B2D26;
+        transition: 0.3s;
+    }
+
+    h2,
+    button {
+        transform: scaleY(0);
+        animation: open 1.5s ease forwards;
+    }
+}
+
+@keyframes open {
+    to {
+        transform: scaleY(1);
+    }
+}
+
+.sixth-section {
+    width: 100%;
+    margin-top: 200px;
+    padding-bottom: 30px;
+    overflow: hidden;
+}
+
+.MainOfSixth {
+    display: flex;
+    animation: move 30s linear infinite;
+
+    div {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        margin-right: 40px;
+        flex-shrink: 0;
+    }
+
+    p {
+        font-size: 30px;
+        color: #6B7A3A;
+    }
+
+    img {
+        width: 24px;
+    }
+}
+
+.sixth-section:active .MainOfSixth {
+    animation-play-state: paused;
+}
+
+@keyframes move {
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+footer {
+    width: 100%;
+    background-color: #523729;
+    color: #FAF4E6;
+    padding: 35px 38px;
+    font-size: 14px;
+
+    a {
+        color: #FAF4E6;
+    }
+
+    hr {
+        border: none;
+        border-top: 1px solid #FAF4E6;
+        margin: 30px 0;
+    }
+}
+
+.MainOfFooter {
+    display: flex;
+    justify-content: space-between;
+}
+
+.FirstOfFooter {
+    flex: 1;
+
+    h3 {
+        font-size: 24px;
+        font-weight: 400;
+        margin-bottom: 20px;
+    }
+
+    p {
+        max-width: 350px;
+        line-height: 1.4;
+    }
+}
+
+.SecondOfFooter {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.ThirdOfFooter {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 15px;
+    text-align: right;
+
+    p {
+        max-width: 350px;
+    }
+
+    .icons {
+        display: flex;
+        gap: 10px;
+    }
+
+    i {
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        background-color: #FAF4E6;
+        color: #523729;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+.BottomOfFooter {
+    display: flex;
+    justify-content: space-between;
+
+    .links {
+        display: flex;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 700px) {
+    main h1 {
+        font-size: 40px;
+        padding-top: 40px;
+    }
+
+    .firstSection {
+        width: 100%;
+        gap: 40px;
+    }
+
+    .image-container {
+        height: 250px;
+    }
+
+    .image-container img {
+        width: 100%;
+        height: 250px;
+        animation: none;
+    }
+
+    .second-section {
+        width: 100%;
+        padding: 0 15px;
+        margin-top: 80px;
+        flex-direction: column;
+        gap: 40px;
+
+        img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        p {
+            max-width: 100%;
+        }
+
+        button {
+            width: 100%;
+        }
+    }
+
+    .food {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+
+    .food h2 {
+        grid-column: 1 / 2;
+        font-size: 28px;
+    }
+
+    .food h2 br {
+        display: none;
+    }
+
+    .big-img {
+        grid-row: auto;
+        height: 300px;
+    }
+
+    .food .text p {
+        font-size: 20px;
+    }
+
+    .small-images img {
+        height: 160px;
+    }
+
+    .third-section {
+        width: 100%;
+    }
+
+    .MainOfThird {
+        margin-top: 80px;
+        padding: 0 15px;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .FirstOfThird,
+    .ThirdOfThird {
+        flex: none;
+        max-width: 100%;
+    }
+
+    .FirstOfThird h2 {
+        font-size: 36px;
+    }
+
+    .FirstOfThird p br {
+        display: none;
+    }
+
+    .SecondOfThird {
+        padding: 0;
+        border: none;
+    }
+
+    .SecondOfThird img {
+        width: 100%;
+    }
+
+    .fourth-section {
+        padding: 0 15px;
+        margin-top: 80px;
+    }
+
+    .SecondOfFourth p {
+        font-size: 20px;
+    }
+
+    .ThirdOfFourth img {
+        height: 300px;
+    }
+
+    .fifth-section {
+        padding: 0 15px;
+        margin-top: 80px;
+    }
+
+    .MainOfFifth {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .FirstOfFifth,
+    .SecondOfFifth {
+        flex: none;
+    }
+
+    .FirstOfFifth img {
+        height: 300px;
+    }
+
+    .SecondOfFifth {
+        padding: 50px 15px;
+    }
+
+    .SecondOfFifth h2 {
+        font-size: 34px;
+    }
+
+    .sixth-section {
+        margin-top: 80px;
+    }
+
+    footer {
+        padding: 35px 15px;
+    }
+
+    .MainOfFooter {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .FirstOfFooter,
+    .SecondOfFooter,
+    .ThirdOfFooter {
+        flex: none;
+    }
+
+    .SecondOfFooter {
+        align-items: flex-start;
+    }
+
+    .ThirdOfFooter {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .BottomOfFooter {
+        flex-direction: column;
+        gap: 15px;
+    }
+}

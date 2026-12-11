@@ -1,0 +1,187 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #FAF4E6;
+  font-family: "Forum", serif;
+}
+
+.gallery-wrap {
+  margin: 0 auto;
+  padding: 60px 30px;
+}
+
+.main-title {
+  font-size: 52px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  margin-bottom: 28px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.filter-btns {
+  display: flex;
+  gap: 10px;
+}
+
+.f-btn {
+  background: transparent;
+  border: 1px solid #6b241c;
+  color: #6b241c;
+  padding: 7px 16px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.f-btn:hover,
+.f-btn.active {
+  background-color: #6b241c;
+  color: #f6f2e9;
+}
+
+.reset-btn {
+  background: transparent;
+  border: 1px solid #6b241c;
+  color: #6b241c;
+  padding: 8px 42px;
+  border-radius: 25px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.reset-btn:hover {
+  background-color: #6b241c;
+  color: #f6f2e9;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  align-items: stretch;
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.pic {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.pic::after {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.pic-tag {
+  position: absolute;
+  bottom: 22px;
+  left: 24px;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 400;
+  z-index: 2;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.pic:hover::after {
+  opacity: 1;
+}
+
+.pic:hover .pic-tag {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.pic:hover img {
+  transform: scale(1.03);
+}
+
+.pic.hide {
+  display: none;
+}
+
+.h-sm {
+  height: 180px;
+}
+
+.h-md {
+  height: 240px;
+}
+
+.h-lg {
+  height: 320px;
+}
+
+.h-xl {
+  height: 420px;
+}
+
+.col .pic:last-child {
+  flex: 1;
+  min-height: 180px;
+}
+
+@media (max-width: 500px) {
+    .gallery-wrap {
+        padding: 30px 15px;
+    }
+
+    .main-title {
+        font-size: 30px; /* სათაურის დაპატარავება */
+    }
+
+    .filter-btns {
+        flex-wrap: wrap; /* ღილაკები ახალ ხაზზე გადადის */
+    }
+
+    .photo-grid {
+        grid-template-columns: 1fr; /* სამი სვეტი ერთ სვეტად შვება*/
+    }
+
+    .h-sm {
+        height: 150px;
+    }
+
+    .h-md {
+        height: 200px;
+    }
+
+    .h-lg {
+        height: 250px;
+    }
+
+    .h-xl {
+        height: 300px;
+    }
+}

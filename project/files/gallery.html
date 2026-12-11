@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inside La Tavola</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Forum&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>LA TAVOLA</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="onlineordering.html">Online Ordering</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reservations.html">Reservations</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="user-actions">
+            <a href="registration.html" class="login">
+                <div class="user-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <span class="loginisSpan">Log in</span>
+            </a>
+
+            <a href="#" class="cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+
+        <ul class="burger-menu">
+            <i class="fa-solid fa-bars"></i>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="onlineordering.html">Online Ordering</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </header>
+    <hr>
+
+    <section class="gallery-wrap">
+        <h1 class="main-title">INSIDE LA TAVOLA</h1>
+
+        <div class="top-bar">
+            <div class="filter-btns">
+                <button class="f-btn" data-type="decor">Decor</button>
+                <button class="f-btn" data-type="food">Food</button>
+                <button class="f-btn" data-type="customers">Happy customers</button>
+                <button class="f-btn" data-type="staff">Staff</button>
+            </div>
+            <button class="reset-btn" id="resetBtn">Reset</button>
+        </div>
+
+        <div class="photo-grid">
+            <!-- სვეტი 1 -->
+            <div class="col">
+                <div class="pic h-xl" data-cat="decor">
+                    <img src="/assets/gallery1.png" alt="Decor">
+                    <span class="pic-tag">Decor</span>
+                </div>
+                <div class="pic h-sm" data-cat="staff">
+                    <img src="/assets/gallery2.png" alt="Staff">
+                    <span class="pic-tag">Staff</span>
+                </div>
+                <div class="pic h-md" data-cat="staff">
+                    <img src="/assets/gallery3.png" alt="Staff">
+                    <span class="pic-tag">Staff</span>
+                </div>
+                <div class="pic h-sm" data-cat="food">
+                    <img src="/assets/gallery4.png" alt="Food">
+                    <span class="pic-tag">Food</span>
+                </div>
+                <div class="pic h-lg" data-cat="food">
+                    <img src="/assets/gallery5.png" alt="Food">
+                    <span class="pic-tag">Food</span>
+                </div>
+                <div class="pic h-sm" data-cat="customers">
+                    <img src="/assets/gallery6.png" alt="Happy customers">
+                    <span class="pic-tag">Happy customers</span>
+                </div>
+            </div>
+
+            <!-- სვეტი 2 -->
+            <div class="col">
+                <div class="pic h-lg" data-cat="decor">
+                    <img src="/assets/gallery7.png" alt="Decor">
+                    <span class="pic-tag">Decor</span>
+                </div>
+                <div class="pic h-sm" data-cat="staff">
+                    <img src="/assets/gallery8.png" alt="Staff">
+                    <span class="pic-tag">Staff</span>
+                </div>
+                <div class="pic h-md" data-cat="staff">
+                    <img src="/assets/gallery9.png" alt="Staff">
+                    <span class="pic-tag">Staff</span>
+                </div>
+                <div class="pic h-sm" data-cat="food">
+                    <img src="/assets/gallery10.png" alt="Food">
+                    <span class="pic-tag">Food</span>
+                </div>
+                <div class="pic h-md" data-cat="food">
+                    <img src="/assets/gallery11.png" alt="Food">
+                    <span class="pic-tag">Food</span>
+                </div>
+                <div class="pic h-sm" data-cat="customers">
+                    <img src="/assets/gallery12.png" alt="Happy customers">
+                    <span class="pic-tag">Happy customers</span>
+                </div>
+                <div class="pic h-sm" data-cat="customers">
+                    <img src="/assets/gallery13.png" alt="Happy customers">
+                    <span class="pic-tag">Happy customers</span>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="pic h-sm" data-cat="decor">
+                    <img src="/assets/gallery14.png" alt="Decor">
+                    <span class="pic-tag">Decor</span>
+                </div>
+                <div class="pic h-lg" data-cat="decor">
+                    <img src="/assets/gallery15.png" alt="Decor">
+                    <span class="pic-tag">Decor</span>
+                </div>
+                <div class="pic h-md" data-cat="staff">
+                    <img src="/assets/gallery16.png" alt="Staff">
+                    <span class="pic-tag">Staff</span>
+                </div>
+                <div class="pic h-xl" data-cat="food">
+                    <img src="/assets/gallery17.png" alt="Food">
+                    <span class="pic-tag">Food</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="MainOfFooter">
+            <div class="FirstOfFooter">
+                <h3>LA TAVOLA</h3>
+                <p><b>La Tavola – Authentic Italian Dining</b><br>
+                    Bringing the flavors of Italy to your table since 1998.</p>
+            </div>
+
+            <div class="SecondOfFooter">
+                <h4>CONTACT US</h4>
+                <a href="mailto:hello@latavola-italian.com">hello@latavola-italian.com</a>
+                <p>123 Via Roma Street, New York, NY 10012</p>
+                <a href="tel:+12125550198">+1 (212) 555-0198</a>
+            </div>
+
+            <div class="ThirdOfFooter">
+                <h4>FOLLOW US</h4>
+                <p>See our latest dishes, events, and behind-the-scenes moments.</p>
+                <div class="icons">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-tiktok"></i>
+                    <i class="fa-brands fa-facebook-f"></i>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="BottomOfFooter">
+            <div class="links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+            <p>© 2035 by La Tavola.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
